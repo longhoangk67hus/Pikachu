@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class SoundManager : MonoBehaviour
+public class SoundManager : Singleton<SoundManager>
 {
     [SerializeField] private AudioSource _backgroundAudioSource;
     [SerializeField] private AudioSource _connectEffectAudioSource;
